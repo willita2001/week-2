@@ -1,0 +1,220 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background-color: #f5f5ff;
+  color: #474747;
+  scroll-behavior: smooth;
+}
+
+/* Header & Navbar */
+.header {
+  background: #b464fe;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  padding: 1rem 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: white;
+}
+
+.navbar a {
+  margin-left: 15px;
+  color: rgb(0, 8, 0);
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.navbar a:hover {
+  color: #d0bbff;
+}
+
+.dropdown-menu a:hover {
+  background-color: #fafafa;
+}
+
+/* Home Animation */
+.anime {
+  background: #190019;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  overflow: hidden;
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.anime h1 span {
+  position: relative;
+  font-family: "Lato", sans-serif;
+  top: -20px;
+  color: white;
+  font-size: 6rem;
+  display: inline-block;
+  text-shadow: 0 1px #b7b7b7, 0 2px #b7b7b7, 0 3px #b7b7b7, 0 4px #767676,
+               0 5px #b7b7b7, 0 6px transparent, 0 7px transparent,
+               0 8px transparent, 0 9px transparent, 0 10px 10px rgba(0, 0, 0, 0.5);
+  animation: bounce 0.45s ease infinite alternate;
+}
+
+.anime h1 span:nth-child(2) { animation-delay: 0.15s; }
+.anime h1 span:nth-child(3) { animation-delay: 0.25s; }
+.anime h1 span:nth-child(4) { animation-delay: 0.35s; }
+.anime h1 span:nth-child(5) { animation-delay: 0.45s; }
+
+@keyframes bounce {
+  100% { top: 20px; }
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 2rem;
+  background-color: #eaeaff;
+}
+
+.hero h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.hero .btn {
+  background: #b464fe;
+  color: white;
+  padding: 0.7rem 1.5rem;
+  border: none;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.hero .btn:hover {
+  background: #a13dd4;
+}
+
+/* Profile Section */
+.profile {
+  text-align: center;
+  padding: 2rem;
+}
+
+.profile img {
+  border-radius: 50%;
+  border: 5px solid #bababa;
+  margin-bottom: 1rem;
+}
+
+.profile h4 {
+  font-size: 1.5rem;
+  color: #222;
+}
+
+/* About Section */
+.about h1 {
+  font-size: 2rem;
+  color: white;
+  margin-bottom: 1rem;
+  background: #b464fe;
+  padding: 1rem 2rem;
+  border-radius: 25px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.about-grid p {
+  max-width: 700px;
+  margin: auto;
+  text-align: justify;
+}
+
+/* Resume Section */
+.resume {
+  color: white;
+  background: #b464fe;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  border-radius: 25px;
+}
+
+.card-container {
+  display: flex;
+  gap: 100px;
+  padding: 20px;
+  overflow-x: auto;
+}
+
+.card {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  padding: 20px;
+  width: 550px;
+  height: 450px;
+  border-radius: 10px;
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.3);
+}
+
+.resume ul {
+  list-style: square inside;
+  padding-left: 1rem;
+}
+
+/* Contact Section */
+.contact {
+  background: #f0f0ff;
+  padding: 2rem;
+}
+
+.contact h2 {
+  color: white;
+  margin-bottom: 1rem;
+  background: #b464fe;
+  padding: 1rem 2rem;
+  border-radius: 25px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.contact p {
+  font-size: 1.1rem;
+  margin: 0.5rem 0;
+}
+
+/* Scroll to Top Button */
+.scroll-top-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #b464fe;
+  color: white;
+  font-size: 1.5rem;
+  padding: 0.5rem 0.6rem;
+  border-radius: 50%;
+  text-decoration: none;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  transition: transform 0.15s;
+}
+
+.scroll-top-btn:hover {
+  transform: scale(1.2);
+}
